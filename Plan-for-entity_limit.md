@@ -7,7 +7,7 @@ Upcoming Functionalities
 1. Bug fixes - Ongoing
 1. Show a configurable message with Access Denied - `Alpha 3`
 1. Add support for Unit Test Cases - Ongoing
-
+1. Support for configuration entities
 
 Known Bugs
 
