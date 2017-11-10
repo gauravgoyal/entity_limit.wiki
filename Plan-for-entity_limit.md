@@ -10,6 +10,7 @@ Upcoming Functionalities
 1. Add support for Unit Test Cases - Ongoing
 1. Support for configuration entities
 1. Entity Limit counter - Create a block which can be placed anywhere on the site which will show the counter for logged in user.
+1. Time-based entity limit creation plugin
 
 Known Bugs
 
