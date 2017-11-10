@@ -5,4 +5,5 @@ Upcoming Functionalities
 1. Unlimited content creation - using `-1` - `Alpha 2`
 1. Documentation for entity_limit - Ongoing - Maximum work to be completed by Alpha 3
 1. Bug fixes - Ongoing
+1. Show a configurable message with Access Denied - `Alpha 3`
 
