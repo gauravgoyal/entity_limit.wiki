@@ -6,4 +6,4 @@ Upcoming Functionalities
 1. Documentation for entity_limit - Ongoing - Maximum work to be completed by Alpha 3
 1. Bug fixes - Ongoing
 1. Show a configurable message with Access Denied - `Alpha 3`
-
+1. Add support for Unit Test Cases - Ongoing
