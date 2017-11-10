@@ -7,3 +7,8 @@ Upcoming Functionalities
 1. Bug fixes - Ongoing
 1. Show a configurable message with Access Denied - `Alpha 3`
 1. Add support for Unit Test Cases - Ongoing
+
+
+Known Bugs
+
+* If you have an entity limit configuration with 10 user limits and you want to remove 5th user limit, it will always delete the last limit.
