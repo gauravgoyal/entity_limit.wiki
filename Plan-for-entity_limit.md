@@ -1,0 +1,8 @@
+Upcoming Functionalities
+
+1. Precedence/Priority among roles - Separate configuration page - `Alpha 3`
+1. Plugins for Content filtering - Field value based plugin - `Alpha 2`
+1. Unlimited content creation - using `-1` - `Alpha 2`
+1. Documentation for entity_limit - Ongoing - Maximum work to be completed by Alpha 3
+1. Bug fixes - Ongoing
+
